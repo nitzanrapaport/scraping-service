@@ -1,0 +1,3 @@
+after run the project, enter on your browser:
+http://localhost:8080/scrapeAndSaveBooks?url=http://books.toscrape.com
+

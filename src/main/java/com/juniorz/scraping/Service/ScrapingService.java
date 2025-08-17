@@ -3,11 +3,13 @@ package com.juniorz.scraping.Service;
 import org.jsoup.Jsoup;
 import java.io.IOException;
 import org.jsoup.nodes.Document;
+import org.springframework.stereotype.Service;
+
 import java.io.FileWriter;
 import java.io.PrintWriter;
 import java.util.HashMap;
 import java.util.Map;
-
+@Service
 public class ScrapingService {
     /**
      * Fetches HTML content from the given URL and returns it as a Jsoup Document.
